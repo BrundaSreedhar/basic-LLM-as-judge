@@ -1,0 +1,5 @@
+.env
+__pycache__/
+*.pyc
+evals/results/*.json
+!evals/results/.gitkeep

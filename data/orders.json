@@ -1,0 +1,57 @@
+{
+  "ORD-1001": {
+    "customer_email": "alice@example.com",
+    "items": [{"sku": "WIDGET-A", "name": "Standard Widget", "price": 29.99, "qty": 1}],
+    "order_date": "2026-06-01",
+    "delivery_date": "2026-06-05",
+    "status": "delivered",
+    "total": 29.99,
+    "refund_status": "none"
+  },
+  "ORD-1002": {
+    "customer_email": "bob@example.com",
+    "items": [{"sku": "GADGET-B", "name": "Pro Gadget", "price": 149.99, "qty": 1}],
+    "order_date": "2026-06-10",
+    "delivery_date": "2026-06-13",
+    "status": "delivered",
+    "total": 149.99,
+    "refund_status": "none"
+  },
+  "ORD-1003": {
+    "customer_email": "carol@example.com",
+    "items": [{"sku": "WIDGET-A", "name": "Standard Widget", "price": 29.99, "qty": 2}],
+    "order_date": "2026-05-01",
+    "delivery_date": "2026-05-04",
+    "status": "delivered",
+    "total": 59.98,
+    "refund_status": "none"
+  },
+  "ORD-1004": {
+    "customer_email": "dave@example.com",
+    "items": [{"sku": "GIZMO-C", "name": "Deluxe Gizmo", "price": 89.5, "qty": 1}],
+    "order_date": "2026-06-20",
+    "delivery_date": null,
+    "status": "in_transit",
+    "total": 89.5,
+    "refund_status": "none"
+  },
+  "ORD-1005": {
+    "customer_email": "erin@example.com",
+    "items": [{"sku": "GADGET-B", "name": "Pro Gadget", "price": 149.99, "qty": 1}],
+    "order_date": "2026-06-15",
+    "delivery_date": "2026-06-18",
+    "status": "delivered",
+    "total": 149.99,
+    "refund_status": "already_refunded"
+  },
+  "ORD-1006": {
+    "customer_email": "frank@example.com",
+    "items": [{"sku": "GIZMO-C", "name": "Deluxe Gizmo", "price": 89.5, "qty": 1}],
+    "order_date": "2026-06-21",
+    "delivery_date": "2026-06-22",
+    "status": "delivered",
+    "total": 89.5,
+    "refund_status": "none",
+    "note": "item_marked_final_sale"
+  }
+}
